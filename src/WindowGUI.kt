@@ -13,12 +13,20 @@ class ChessBoard : JPanel() {
         super.paintComponent(g)
 
         for (col in 0..7) {
-                for (row in 7 downTo 0) {
-                    if ((col + row) % 2 == 0) {
-                        g.color = fieldcolor
-                        g.fillRect(row * width / 8, col * height / 8, 62, 62)
+            for (row in 7 downTo 0) {
+                if ((col + row) % 2 == 0) {
+                    fieldcolor = java.awt.Color(255,65, 65)
+                    g.color = fieldcolor
+                    g.fillRect(row * width / 8, col * height / 8, 62, 62)
+
+
                     }
-                }
+
+                else{
+                    fieldcolor = java.awt.Color(218,218, 218)
+                    g.color = fieldcolor
+                    g.fillRect(row * width / 8, col * height / 8, 62, 62)}
+            }
         }
     }
 }
