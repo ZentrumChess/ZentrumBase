@@ -23,7 +23,7 @@ class ChessBoard : JPanel() {
                     }
 
                 else{
-                    fieldcolor = java.awt.Color(218,218, 218)
+                    fieldcolor = java.awt.Color(253,253, 253)
                     g.color = fieldcolor
                     g.fillRect(row * width / 8, col * height / 8, 62, 62)}
             }
@@ -38,11 +38,12 @@ class ChessBoard : JPanel() {
             val frame = JFrame("Chess")
             var startpanel = JPanel()
             val chessboard = ChessBoard()
+            val figures = Figures()
             JFrame("Chess")
 
 
             chessboard.isVisible = false
-            chessboard.setSize(512, 512)
+            chessboard.setSize(500, 512)
             startpanel.alignmentY = Component.CENTER_ALIGNMENT
             frame.defaultCloseOperation = JFrame.EXIT_ON_CLOSE
             startpanel = JPanel()
@@ -50,7 +51,7 @@ class ChessBoard : JPanel() {
             startpanel.add(pvpbutton)
             startpanel.add(botbutton)
             startpanel.setSize(300, 300)
-            frame.setSize(512, 535)
+            frame.setSize(500, 512)
             frame.isVisible = true
             frame.add(startpanel)
             pvpbutton.isEnabled = true
@@ -74,13 +75,22 @@ class ChessBoard : JPanel() {
 
         }
 
-        fun bot() {
+class Figures : JPanel() {
+    override fun paintComponent(g: Graphics) {
+        super.paintComponent(g)
+
+        fun figures() {
+
 
             for (row in 0..7) {
                 for (col in 0..7) {
-                    Color(255, 65, 65)
-
+                    if (board[row][col] > 0) {
+                        g.color = fieldcolor
+                        fieldcolor = java.awt.Color(255, 255, 255)
+                        g.fillOval(row * 64, col * 64, 64, 64)
+                    }
                 }
             }
         }
-
+    }
+}
