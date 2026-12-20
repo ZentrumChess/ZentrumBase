@@ -1,5 +1,6 @@
+//Main.kt
 fun main() {
     initializeBoard()
     board()
-    chessgui()
+    //chessgui()
 }

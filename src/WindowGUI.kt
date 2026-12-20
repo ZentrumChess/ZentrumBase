@@ -1,3 +1,4 @@
+//WindowGUI.kt
 import java.awt.Component
 import javax.swing.JPanel
 import javax.swing.JButton
@@ -96,4 +97,3 @@ class ChessBoard : JPanel() {
             }
         }
     }
-
