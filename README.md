@@ -1,8 +1,7 @@
 # Chess Engine for Kotlin ♟️
 
-A chess project written in Kotlin.
+A chess Engine written in Kotlin
 
-## Currently Working On
+## Status
 
-- Generating a properly sized and perfectly aligned chessboard (not as easy as it sounds).
-- Adding draggable chess pieces. 
+I am currently focusing on the backend for the time being. Current on the identification of the type and color of a figure
