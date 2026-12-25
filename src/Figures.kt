@@ -1,5 +1,6 @@
 //Figures.kt
 import kotlin.math.abs
+
 enum class PieceType {
     PAWN,
     KNIGHT,
@@ -31,4 +32,19 @@ fun getPieceColor(value: Int): PieceColor? {
         value < 0 -> PieceColor.BLACK
         else -> null
     }
+}
+
+data class Piece(
+    val ptype: PieceType,
+    val pcolor: PieceColor,
+)
+
+fun getPiece(value: Int): Piece? {
+    val ptype = getPieceType(value)
+    val pcolor = getPieceColor(value)
+
+    if (ptype == null || pcolor == null) {
+        return null
+    }
+    return Piece(ptype, pcolor)
 }
