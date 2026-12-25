@@ -19,3 +19,10 @@ field states:
 6 = white king
 
 project started 9 Dec 2026
+
+how to use move input: for example "pe4-e5"
+
+p = pawn
+e4 = old position
+- = hyphen
+e5 = new position

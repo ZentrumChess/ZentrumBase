@@ -7,5 +7,6 @@ fun main() {
             println(getPiece(board[row][col]))
         }
     }
+    Move()
     //chessgui()
 }

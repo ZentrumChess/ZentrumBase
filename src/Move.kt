@@ -1,5 +1,7 @@
-//Move.kt
+import kotlin.system.exitProcess
 
+//Move.kt
+var inputvalid: Boolean? = null
 enum class MoveType {
     NORMAL,
     CAPTURE,
@@ -16,4 +18,37 @@ data class Move(
     val type: MoveType
 )
 
+fun Move(){
+    println("move: ")
+    var input = readln()
+    if (input == "") {
+        inputvalid = false
+    }
+    else {
+        val pieceType = when (input[0]) {
+            'p' -> PieceType.PAWN
+            'r' -> PieceType.ROOK
+            'b' -> PieceType.BISHOP
+            'q' -> PieceType.QUEEN
+            'k' -> PieceType.KING
+            'n' -> PieceType.KNIGHT
+            else -> null
+        }
+        if (input[3] == '-') {
+            inputvalid = true
+        } else
+            inputvalid = false
+        if (pieceType == null)
+            inputvalid = false
+        val fromCol = input[1]
+        val fromRow = input[2]
+        val toCol = input[4]
+        val toRow = input[5]
+    if (input.length == 6) {
+        inputvalid = true
+    }
+        else inputvalid = false
+    }
+
+}
 //to be continued
