@@ -74,6 +74,7 @@ class ChessBoard : JPanel() {
             startpanel.isVisible = false
             chessboard.isVisible = true
             frame.add(chessboard)
+
         }
 
     }
@@ -89,7 +90,7 @@ class ChessBoard : JPanel() {
                     for (col in 0..7) {
                         if (board[row][col] > 0) {
                             g.color = fieldcolor
-                            fieldcolor = java.awt.Color(255, 255, 255)
+                            fieldcolor = java.awt.Color(0, 0, 0)
                             g.fillOval(row * 64, col * 64, 64, 64)
                         }
                     }

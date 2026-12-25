@@ -2,6 +2,10 @@
 fun main() {
     initializeBoard()
     board()
-    println(getPiece(5))
+    for (row in 0..7) {
+        for (col in 0..7) {
+            println(getPiece(board[row][col]))
+        }
+    }
     //chessgui()
 }
