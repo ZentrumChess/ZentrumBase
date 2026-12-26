@@ -1,3 +1,17 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Secrets and credentials
+*.pem
+*.key
+*.jks
+*.keystore
+
+# Local configuration
+.idea/workspace.xml
+
 ### IntelliJ IDEA ###
 out/
 !**/src/main/**/out/
