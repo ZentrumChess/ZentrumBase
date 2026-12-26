@@ -9,8 +9,7 @@ I am currently focusing on the backend for the time being. Current on the identi
 # Status:
 
 🟢 Board Generation as Array  
-🟡 Identify Figures  
-🟠 Board Generation as Window  
+🟢 Identify Figures  
 🔴 Legal Move Detection  
 🔴 1v1 System  
 🔴 Chess Engine Features (for example knowing best next move)  
